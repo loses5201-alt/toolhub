@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "software": [
     {
       "id": "line",
@@ -271,7 +271,7 @@
       "icon": "🧑‍💻",
       "official": "https://code.visualstudio.com/",
       "download": "https://code.visualstudio.com/download",
-      "version": "1.150.0",
+      "version": "1.151.0",
       "github": "microsoft/vscode",
       "note": "官方網域 code.visualstudio.com。"
     },
