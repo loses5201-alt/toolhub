@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "software": [
     {
       "id": "line",
@@ -366,7 +366,7 @@
       "icon": "🎬",
       "official": "https://handbrake.fr/",
       "download": "https://handbrake.fr/downloads.php",
-      "version": "1.11.2",
+      "version": "1.12.0",
       "note": "免費開源的影片轉檔工具,壓縮影片、轉成 MP4 給手機或電視播放。官方網域 handbrake.fr。",
       "github": "HandBrake/HandBrake"
     },
